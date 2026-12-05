@@ -1214,7 +1214,7 @@ footer p {
 
   <!-- Customer Dashboard -->
   <section class="view" id="customerDashboard" hidden>
-    <h1>My Dashboard</h1>
+    <h1>Dashboard</h1>
     <div class="row">
       <button class="btn" onclick="navigateTo('medicines')">Shop Medicines</button>
       <button class="btn alt" onclick="navigateTo('cartPage')">View Cart</button>
@@ -1708,7 +1708,7 @@ function updateNav() {
   const items = [
     {text: 'Home', href: '#customerHome', show: currentUser && currentUser.role === 'customer'},
     {text: 'Medicines', href: '#medicines', show: currentUser && currentUser.role === 'customer'},
-    {text: 'My Dashboard', href: '#customerDashboard', show: currentUser && currentUser.role === 'customer'},
+    {text: 'Dashboard', href: '#customerDashboard', show: currentUser && currentUser.role === 'customer'},
     {text: 'About', href: '#aboutPage', show: currentUser && currentUser.role !== 'admin'},
     {text: 'Contact', href: '#contactPage', show: currentUser && currentUser.role !== 'admin'},
     {text: 'Request Item', href: '#requestItem', show: currentUser && currentUser.role === 'customer'},
